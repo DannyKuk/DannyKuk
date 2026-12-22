@@ -9,9 +9,15 @@
   <a href="mailto:danny@dkwebsite.de"><img alt="Email: danny@dkwebsite.de" src="https://img.shields.io/badge/Email-danny@dkwebsite.de-6A8C79?style=flat-square&labelColor=1C2A23" height="26"></a>
 </p>
 
-Since 2023 I've mostly built maps: web GIS for wind-park planning at Caeli Wind, and a mapping platform for public agencies at Qntrol. These days I build apps on language models: RAG, agents and tools, evals, voice. I'm doing the AI Engineering specialization at Turing College and building **Bleep**, an on-call agent for Docker hosts that notices incidents, works out why, and asks before it fixes anything. It goes public soon.
+Since 2023 I've mostly built maps: web GIS for wind-park planning at Caeli Wind, and a mapping platform for public agencies at Qntrol. These days I build apps on language models: RAG, agents and tools, evals, voice. In December 2026 I finished the AI Engineering course at Turing College. My capstone was **Inkfield**, which turns a sketch of a shooter map into a 3D map you can walk through. Before that I built [**Bleep**](https://github.com/DannyKuk/bleep), an on-call agent for Docker hosts that notices incidents, works out why, and asks before it fixes anything.
 
 ### Projects
+
+<a href="https://github.com/DannyKuk/inkfield"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/inkfield-dark.svg">
+  <img alt="Inkfield: sketch a shooter map, bots playtest it, an agent proposes fixes you approve, and you walk the result in 3D" src="assets/inkfield-light.svg" width="100%">
+</picture></a>
+<sub><a href="https://inkfield.dkwebsite.de">Film and 3D replay</a></sub>
 
 <table>
   <tr>

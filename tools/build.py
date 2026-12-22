@@ -247,12 +247,18 @@ PROJECTS = [
 ]
 
 
+# Full-width tile above the others: the latest project.
+FEATURED = ("inkfield", "Inkfield",
+            "Sketch a shooter map on paper. Bots playtest it, an agent proposes fixes you approve, "
+            "and you walk the result in 3D.",
+            "Python, FastAPI, LangGraph, OpenCV, Blender, Next.js, three.js", 5, (0.86, 0.2, 0.07, 0.2))
+
 LAKES = [(0.92, 0.88, 0.11, 0.24), None, (0.9, 0.08, 0.13, 0.22), (0.96, 0.5, 0.07, 0.3)]
 
 
-def tile(theme, slug, name, desc, stack, seed, lake):
+def tile(theme, slug, name, desc, stack, seed, lake, w=600):
     t = THEMES[theme]
-    w, h = 600, 300
+    h = 300
     xs, ys, Z = terrain(w, h, seed=seed, hills=dict(n=5, x=(0.78, 1.3), r=(0.1, 0.26)),
                         lake=lake)
     lake_level = 0.45 * Z.min() if lake else None
@@ -270,6 +276,7 @@ def tile(theme, slug, name, desc, stack, seed, lake):
 
 if __name__ == "__main__":
     for th in THEMES:
+        (OUT / f"inkfield-{th}.svg").write_text(tile(th, *FEATURED, w=1200))
         for (slug, name, desc, stack, seed), lake in zip(PROJECTS, LAKES):
             (OUT / f"{slug}-{th}.svg").write_text(tile(th, slug, name, desc, stack, seed, lake))
     for p in sorted(OUT.iterdir()):
