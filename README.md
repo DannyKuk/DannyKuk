@@ -13,11 +13,14 @@ Since 2023 I've mostly built maps: web GIS for wind-park planning at Caeli Wind,
 
 ### Projects
 
-<a href="https://github.com/DannyKuk/inkfield"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/inkfield-dark.svg">
-  <img alt="Inkfield: sketch a shooter map, bots playtest it, an agent proposes fixes you approve, and you walk the result in 3D" src="assets/inkfield-light.svg" width="100%">
-</picture></a>
-<sub><a href="https://inkfield.dkwebsite.de">Film and 3D replay</a></sub>
+<div>
+  <a href="https://github.com/DannyKuk/inkfield"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/inkfield-dark.svg">
+    <img alt="Inkfield: sketch a shooter map, bots playtest it, an agent proposes fixes you approve, and you walk the result in 3D" src="assets/inkfield-light.svg" width="100%">
+  </picture></a>
+  <sub><a href="https://inkfield.dkwebsite.de">Film and 3D replay</a></sub>
+</div>
+<br>
 
 <table>
   <tr>
